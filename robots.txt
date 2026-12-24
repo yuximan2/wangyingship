@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yuximan2.github.io/wangyingship/sitemap.xml
